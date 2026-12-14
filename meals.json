@@ -30,7 +30,8 @@
     "level": "Posted hours / user supplied",
     "transit": "",
     "extra": "https://www.archchicago.org/web/chicago-catholic/chicagoland/-/article/2024/01/17/catholic-worker-house-serving-uptown-community-for-50-yea-1",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "harvest",
@@ -80,7 +81,7 @@
         "end": 1110
       }
     ],
-    "notes": "Church soup kitchen; basement. Ask about entry and accessibility.",
+    "notes": "Church soup kitchen; basement. Ask about entry and accessibility. Alternate number on the Nourishing Hope sheet: 773-878-2114.",
     "source": "https://www.chicagosfoodbank.org/locations/st-thomas-of-canterbury/",
     "level": "Food Depository",
     "transit": "",
@@ -128,7 +129,7 @@
         "end": 1170
       }
     ],
-    "notes": "Hot meals until supplies run out. Grocery pantry registration is separate.",
+    "notes": "Hot meals until supplies run out. Grocery pantry registration is separate. The February 2025 sheet lists 8 PM. Plan for the earlier 7:30 PM cutoff.",
     "source": "https://friendshipcenterchicago.org/contact/",
     "level": "Provider",
     "transit": "Rockwell Brown Line station, per provider.",
@@ -206,7 +207,8 @@
     "level": "Provider",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "fourth-dinner",
@@ -225,7 +227,7 @@
         "end": 1050
       }
     ],
-    "notes": "Hot meal; limited seating, enter from Michigan Avenue courtyard.",
+    "notes": "Hot meal; limited seating, enter from Michigan Avenue courtyard. Meals Ministry phone on the Nourishing Hope sheet: 312-787-4570.",
     "source": "https://fourthchurch.org/meals/",
     "level": "Provider",
     "transit": "",
@@ -258,7 +260,7 @@
         "end": 690
       }
     ],
-    "notes": "Cold sandwich lunches; Tuesday–Thursday dine-in, Friday grab-and-go.",
+    "notes": "Cold sandwich lunches; Tuesday–Thursday dine-in, Friday grab-and-go. Meals Ministry phone on the Nourishing Hope sheet: 312-787-4570. Friday service appears only in the newer listing. Confirm before traveling.",
     "source": "https://fourthchurch.org/meals/",
     "level": "Provider",
     "transit": "",
@@ -282,48 +284,11 @@
         "end": 1065
       }
     ],
-    "notes": "At Catholic Charities. Wristbands reported from 4 PM; latest provider page ends at 5:45 PM.",
+    "notes": "At Catholic Charities. Wristbands reported from 4 PM; latest provider page ends at 5:45 PM. Meals Ministry phone on the Nourishing Hope sheet: 312-787-4570. The February 2025 sheet lists 6 PM. Plan for the earlier cutoff.",
     "source": "https://fourthchurch.org/meals/",
     "level": "Provider",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "kenwood",
-    "name": "Kenwood UCC Soup Kitchen",
-    "area": "Kenwood",
-    "address": "4608 S Greenwood Ave 60653, Chicago, IL",
-    "phone": "773-536-9059",
-    "kind": "Hot meal",
-    "access": "Walk-in",
-    "slots": [
-      {
-        "days": [
-          1,
-          2,
-          4,
-          5
-        ],
-        "start": 570,
-        "end": 600
-      },
-      {
-        "days": [
-          1,
-          2,
-          4,
-          5
-        ],
-        "start": 720,
-        "end": 780
-      }
-    ],
-    "notes": "Provider describes breakfast and lunch within 9 AM–1 PM program hours; county lists meal windows shown. Confirm before traveling.",
-    "source": "https://www.kenwooducc.com/community-impact",
-    "level": "Provider",
-    "transit": "",
-    "extra": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
     "checked": "2026-12-06"
   },
   {
@@ -357,7 +322,8 @@
     "level": "Public directory",
     "transit": "",
     "extra": "https://search.211illinois.org/search/b0206b1a-2a66-5c66-bb0d-3b037fc92011",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "ubc",
@@ -391,37 +357,8 @@
     "level": "Public directory",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "pgm",
-    "name": "Pacific Garden Mission",
-    "area": "South Loop",
-    "address": "1458 S Canal St 60607, Chicago, IL",
-    "phone": "312-492-9410",
-    "kind": "Hot meal",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "start": null,
-        "end": null
-      }
-    ],
-    "notes": "Breakfast, lunch and dinner daily; gospel service before each meal. Exact service times not published on provider page.",
-    "source": "https://www.pgm.org/what-we-do/food-and-clothing/",
-    "level": "Provider",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "united",
@@ -438,127 +375,6 @@
         ],
         "start": 960,
         "end": 1080
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "fraternite",
-    "name": "Fraternité Notre Dame",
-    "area": "Austin",
-    "address": "502 N Central Ave 60644, Chicago, IL",
-    "phone": "773-261-0101",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "start": 660,
-        "end": 780
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "matthew",
-    "name": "Matthew House",
-    "area": "Bronzeville",
-    "address": "3728 S Indiana Ave 60653, Chicago, IL",
-    "phone": "773-536-6628",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "start": 480,
-        "end": 540
-      },
-      {
-        "days": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "start": 720,
-        "end": 780
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "sucasa",
-    "name": "Su Casa",
-    "area": "Back of the Yards",
-    "address": "1434 W 51st St 60609, Chicago, IL",
-    "phone": "773-376-9263",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          0
-        ],
-        "start": 600,
-        "end": 690
-      },
-      {
-        "days": [
-          2
-        ],
-        "start": 540,
-        "end": 600
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "hyde",
-    "name": "Hyde Park SDA Soup Kitchen",
-    "area": "Kenwood",
-    "address": "4608 S Drexel Blvd 60653, Chicago, IL",
-    "phone": "773-373-2909",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          3
-        ],
-        "start": 660,
-        "end": 780
       }
     ],
     "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
@@ -592,57 +408,8 @@
     "level": "Directory / call first",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "stephen",
-    "name": "St. Stephen AME Church",
-    "area": "East Garfield Park",
-    "address": "3042 W Washington Blvd 60612, Chicago, IL",
-    "phone": "773-826-7009",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          3,
-          4
-        ],
-        "start": 960,
-        "end": 1080
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "seeds",
-    "name": "Seeds Center of Maple Park",
-    "area": "Morgan Park",
-    "address": "11705 S Elizabeth St 60643, Chicago, IL",
-    "phone": "773-928-5220",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          3,
-          5
-        ],
-        "start": 720,
-        "end": 840
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "cornerstone",
@@ -666,33 +433,8 @@
     "level": "Directory / call first",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "shepherd",
-    "name": "Shepherd’s Hope",
-    "area": "Englewood",
-    "address": "838 W Marquette Rd 60621, Chicago, IL",
-    "phone": "773-351-3336",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
-    "slots": [
-      {
-        "days": [
-          1,
-          3,
-          5
-        ],
-        "start": 720,
-        "end": 840
-      }
-    ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
     "id": "newhope",
@@ -723,68 +465,109 @@
     "level": "Directory / call first",
     "transit": "",
     "extra": "",
-    "checked": "2026-12-06"
+    "checked": "2026-12-06",
+    "optional": true
   },
   {
-    "id": "openarms",
-    "name": "Open Arms Ministry",
-    "area": "Logan Square",
-    "address": "2649 N Francisco Ave 60647, Chicago, IL",
-    "phone": "773-252-3210",
-    "kind": "Meal (format unconfirmed)",
-    "access": "Check first",
+    "id": "seton",
+    "name": "Elizabeth Ann Seton Soup Kitchen",
+    "area": "Lincoln Park",
+    "address": "1010 W Webster Ave 60614, Chicago, IL",
+    "phone": "773-325-8610",
     "slots": [
       {
         "days": [
-          2,
+          1,
           3,
-          4
+          5,
+          6
         ],
-        "start": 600,
-        "end": 690
-      },
-      {
-        "days": [
-          2,
-          3,
-          4
-        ],
-        "start": 720,
-        "end": 810
+        "start": 480,
+        "end": 570
       }
     ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06"
-  },
-  {
-    "id": "fchn",
-    "name": "FCHN Soup Kitchen",
-    "area": "Englewood",
-    "address": "1234 W 59th St 60636, Chicago, IL",
-    "phone": "773-436-8277",
+    "notes": "Morning sandwich service at St. Vincent de Paul.",
     "kind": "Meal (format unconfirmed)",
     "access": "Check first",
+    "transit": "",
+    "source": "https://depaulchurch.org/elizabeth-ann-seton-food-pantry-and-sandwich-kitchen",
+    "extra": "",
+    "level": "Provider",
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "kostka",
+    "name": "St. Stanislaus Kostka Parish — Providence Soup Kitchen",
+    "area": "West Town",
+    "address": "1327 N Noble St 60642, Chicago, IL",
+    "phone": "773-278-2470",
     "slots": [
       {
         "days": [
           1,
           2,
-          4,
-          5
+          3,
+          4
         ],
-        "start": 720,
+        "start": 660,
         "end": 780
       }
     ],
-    "notes": "County directory listing; call to confirm current meal schedule, public access and meal format before making a trip.",
-    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
-    "level": "Directory / call first",
+    "notes": "The parish lists the lower level of the church. The handout directs guests to the adjacent parking lot.",
+    "kind": "Hot meal",
+    "access": "Check first",
     "transit": "",
+    "source": "https://ststanschurch.org/providence-soup-kitchen",
     "extra": "",
-    "checked": "2026-12-06"
+    "level": "Provider",
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "teresa",
+    "name": "St. Teresa of Avila Parish",
+    "area": "Lincoln Park",
+    "address": "1950 N Kenmore Ave 60614, Chicago, IL",
+    "phone": "773-528-6650",
+    "slots": [
+      {
+        "days": [
+          5
+        ],
+        "start": 960,
+        "end": 1080
+      }
+    ],
+    "notes": "Friday meal listed by Nourishing Hope. Call to confirm the serving window and entrance.",
+    "kind": "Hot meal",
+    "access": "Check first",
+    "transit": "",
+    "source": "",
+    "extra": "",
+    "level": "Nourishing Hope · February 2025 / call first",
+    "checked": "2026-12-13"
+  },
+  {
+    "id": "mary",
+    "name": "St. Mary of the Lake",
+    "area": "Uptown",
+    "address": "4220 N Sheridan Rd 60613, Chicago, IL",
+    "phone": "773-280-7700",
+    "slots": [
+      {
+        "days": [
+          3
+        ],
+        "start": 1050,
+        "end": 1140
+      }
+    ],
+    "notes": "Wednesday soup kitchen. Serving hours are from the handout. Call to confirm.",
+    "kind": "Hot meal",
+    "access": "Check first",
+    "transit": "",
+    "source": "https://www.saintmarys.org/parishgroups",
+    "extra": "",
+    "level": "Nourishing Hope · February 2025 / call first",
+    "checked": "2026-12-13"
   }
 ]
