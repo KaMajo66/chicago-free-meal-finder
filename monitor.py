@@ -60,6 +60,8 @@ def candidates(url,page):
             raise ValueError('County table unavailable')
         for r in page.rows:
             if len(r)>=9 and r[2].lower()=='chicago':
+                if r[4] and not r[4].startswith(('606','60707','60827')): continue
+                if key(r[0])=='ststanislauskoska' and street(r[1])=='1351wevergreen': continue
                 yield r[0],r[1],r[5], ' '.join(r[7:9])
     elif url==cassidy:
         if 'Community Meal' not in page.text: raise ValueError('Meal section unavailable')
@@ -74,9 +76,11 @@ def discover(pages):
     for url,p in pages.items():
         for name,address,phone,hours in candidates(url,p):
             k=street(address)
-            if not re.match(r'^\d+\s',address) or not k: continue
+            if not re.match(r'^\d+(?:-\d+)?\s',address) or not k: continue
             if re.search('pantry|grocery',name,re.I) and not re.search('meal|soup kitchen',name,re.I): continue
             if any(k==street(r['address']) or key(name)==key(r['name']) for r in meals+excluded): continue
+            number=re.sub(r'\D','',phone)[-10:]
+            if len(number)==10 and any(number==re.sub(r'\D','',r['phone'])[-10:] for r in meals): continue
             found.setdefault(k,dict(id=digest(k)[:16],name=name,address=address+', Chicago, IL',
                 phone=phone,hours=hours,source=url,status='Verify free prepared meals, eligibility and hours'))
     return found
@@ -100,6 +104,9 @@ def run(weekly,fetch=download):
     for r in meals:
         for u in (r['source'],r.get('extra')):
             if u and u.startswith('https://'): urls.setdefault(u,[]).append(r['id'])
+        if r['id'] in ('harvest','kostka','ravens','care-lp','thomas'):
+            urls.setdefault(county,[]).append(r['id'])
+    state={u:v for u,v in state.items() if u in urls}
     leads=previous.get('leads',{})
     for url,ids in urls.items():
         item=state.setdefault(url,{})

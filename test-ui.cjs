@@ -1,3 +1,4 @@
+global.location={protocol:"file:"};
 const assert=require('node:assert/strict'),fs=require('fs');
 const nodes={},storage={};
 global.document={getElementById:id=>nodes[id]??={value:({day:'all',access:'any',time:'any',kind:'any'})[id]||'',add(){},addEventListener(){},scrollIntoView(){},reset(){}}};
@@ -7,6 +8,18 @@ eval(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>'
 const submit=()=>$('form').onsubmit({preventDefault(){}});
 assert.equal(all().length,15);assert.equal(all().reduce((n,r)=>n+r.slots.reduce((m,s)=>m+s.days.length,0),0),36);$('more').checked=true;render();assert.equal(all().length,21);
 $("more").checked=false;render();assert.equal($("count").textContent,"15 meal programs");for(let d=0;d<7;d++){ $("day").value=String(d);render(); console.log(d,$("count").textContent); } $("more").checked=true;
+assert.deepEqual(BASE,JSON.parse(fs.readFileSync('meals.json','utf8')));
+assert.equal(migrate([...BASE,{...BASE.find(r=>r.id==='ubc'),id:'local-old',name:'Uptown Baptist Church',address:'1011 West Wilson Avenue, Chicago, IL 60640'}]).length,21);
+assert.equal(blocked({id:'new',name:'Alternative',address:'1458 South Canal Street, Chicago'}),true);
+assert.equal(overlaps({start:540,end:null},0,660),true);
+assert.equal(overlaps({start:840,end:null},0,660),false);
+review={sources:{},leads:{example:{id:'test',address:'555 W Example St',name:'Test Kitchen',hours:'Monday',phone:'',source:'https://example.org'}}};
+reviewPanel();
+assert.ok($('reports').innerHTML.includes('Test Kitchen'));
+$('reports').onclick({target:{closest:()=>({dataset:{dismiss:'test'}})}});
+assert.ok(!$('reports').innerHTML.includes('Test Kitchen'));
+$('restoreReviews').onclick();
+assert.ok($('reports').innerHTML.includes('Test Kitchen'));
 const total=BASE.length;
 for(const record of BASE){
  fill(record);
