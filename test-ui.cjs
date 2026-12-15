@@ -1,4 +1,4 @@
-global.location={protocol:"file:"};
+global.window={addEventListener(){}};global.location={protocol:"file:"};
 const assert=require('node:assert/strict'),fs=require('fs');
 const nodes={},storage={};
 global.document={getElementById:id=>nodes[id]??={value:({day:'all',access:'any',time:'any',kind:'any'})[id]||'',add(){},addEventListener(){},scrollIntoView(){},reset(){}}};
@@ -20,6 +20,13 @@ $('reports').onclick({target:{closest:()=>({dataset:{dismiss:'test'}})}});
 assert.ok(!$('reports').innerHTML.includes('Test Kitchen'));
 $('restoreReviews').onclick();
 assert.ok($('reports').innerHTML.includes('Test Kitchen'));
+review=JSON.parse(fs.readFileSync('review.json','utf8'));reviewPanel();
+if(leads.some(x=>verifiedLeads[x.id]?.hours)){
+ const i=leads.findIndex(x=>verifiedLeads[x.id]?.hours);
+ $('reports').onclick({target:{closest:()=>({dataset:{lead:String(i)}})}});
+ const expectedId='lead-'+leads[i].id;submit();assert.equal(all().length,22);assert.equal(custom[0].id,expectedId);
+ custom=[];clearForm();
+}
 const total=BASE.length;
 for(const record of BASE){
  fill(record);

@@ -126,7 +126,13 @@ def run(weekly,fetch=download):
                     r'meal|soup|serving|clos|cancel|holiday|breakfast|lunch|supper|dinner|\d[:.]\d\d|\d\s*[ap]\.?m|\d{3}[-.) ]|\b(mon|tues|wed|thurs|fri|sat|sun)day',x,re.I))
             if len(text)<12: raise ValueError('Insufficient meal information')
             fingerprint=digest(text)
-            if item.get('hash') and item['hash']!=fingerprint: item['changed']=now
+            snippets=re.findall(r'.{0,28}\b(?:\d{1,2}(?::\d{2})?\s*[ap]\.?m|\d{1,2}:\d{2}|closed|cancelled|holiday)\b.{0,32}',text,re.I)[:80]
+            if item.get('hash') and item['hash']!=fingerprint:
+                item['changed']=now
+                prior=item.get('snippets',[])
+                item['before']=' · '.join(x for x in prior if x not in snippets)[:320]
+                item['after']=' · '.join(x for x in snippets if x not in prior)[:320]
+            item['snippets']=snippets
             item.update(hash=fingerprint,success=now,error=None)
         except Exception as exc:
             item['error']=str(exc)[:140]
