@@ -1,0 +1,57 @@
+[
+  {
+    "id": "kenwood",
+    "name": "Kenwood UCC Soup Kitchen",
+    "address": "4608 S Greenwood Ave 60653, Chicago, IL"
+  },
+  {
+    "id": "pgm",
+    "name": "Pacific Garden Mission",
+    "address": "1458 S Canal St 60607, Chicago, IL"
+  },
+  {
+    "id": "fraternite",
+    "name": "Fraternité Notre Dame",
+    "address": "502 N Central Ave 60644, Chicago, IL"
+  },
+  {
+    "id": "matthew",
+    "name": "Matthew House",
+    "address": "3728 S Indiana Ave 60653, Chicago, IL"
+  },
+  {
+    "id": "sucasa",
+    "name": "Su Casa",
+    "address": "1434 W 51st St 60609, Chicago, IL"
+  },
+  {
+    "id": "hyde",
+    "name": "Hyde Park SDA Soup Kitchen",
+    "address": "4608 S Drexel Blvd 60653, Chicago, IL"
+  },
+  {
+    "id": "stephen",
+    "name": "St. Stephen AME Church",
+    "address": "3042 W Washington Blvd 60612, Chicago, IL"
+  },
+  {
+    "id": "seeds",
+    "name": "Seeds Center of Maple Park",
+    "address": "11705 S Elizabeth St 60643, Chicago, IL"
+  },
+  {
+    "id": "shepherd",
+    "name": "Shepherd’s Hope",
+    "address": "838 W Marquette Rd 60621, Chicago, IL"
+  },
+  {
+    "id": "openarms",
+    "name": "Open Arms Ministry",
+    "address": "2649 N Francisco Ave 60647, Chicago, IL"
+  },
+  {
+    "id": "fchn",
+    "name": "FCHN Soup Kitchen",
+    "address": "1234 W 59th St 60636, Chicago, IL"
+  }
+]

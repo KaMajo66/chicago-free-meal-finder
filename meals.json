@@ -327,7 +327,7 @@
   },
   {
     "id": "ubc",
-    "name": "Uptown Baptist Church",
+    "name": "Taste4Grace at Uptown Baptist Church",
     "area": "Uptown",
     "address": "1011 W Wilson Ave 60640, Chicago, IL",
     "phone": "773-784-2922",
@@ -352,13 +352,23 @@
         "end": null
       }
     ],
-    "notes": "Published start times only; end times and access not confirmed.",
-    "source": "https://www.repcassidy.com/food-assistance",
-    "level": "Public directory",
-    "transit": "",
-    "extra": "",
-    "checked": "2026-12-06",
-    "optional": true
+    "notes": "Home-cooked meals five days a week. The church also describes Monday Meal outreach. Start times come from Rep. Cassidy’s directory. Call to confirm service, access and closing times.",
+    "source": "https://www.uptownbaptistchurch.com/taste4grace",
+    "level": "Church and public directory · call first",
+    "transit": "Near Wilson and Sheridan",
+    "extra": "https://www.repcassidy.com/food-assistance",
+    "checked": "2026-12-15",
+    "optional": false,
+    "aliases": [
+      "Uptown Baptist Church",
+      "Taste4Grace",
+      "Uptown Baptist Church Community Meal"
+    ],
+    "verified": {
+      "program": "2026-12-15",
+      "directoryStarts": "2026-12-15",
+      "providerHours": null
+    }
   },
   {
     "id": "united",
@@ -541,7 +551,7 @@
     "kind": "Hot meal",
     "access": "Check first",
     "transit": "",
-    "source": "",
+    "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
     "extra": "",
     "level": "Nourishing Hope · February 2025 / call first",
     "checked": "2026-12-13"
