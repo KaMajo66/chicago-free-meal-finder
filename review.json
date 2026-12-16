@@ -1,102 +1,176 @@
 {
-  "checked": "2026-12-15T19:10+00:00",
+  "checked": "2026-12-16T20:43+00:00",
   "discoveryAttempt": "2026-12-15T19:10+00:00",
   "sources": {
     "https://www.uptownbaptistchurch.com/inchicago": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "e5a87866e79899fc4e03c15cd5031d2beb0567c3a37fc7e353477e6c5b8e2e90",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": []
     },
     "https://francishousechicago.org/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "francis"
       ],
       "hash": "28cdfadf511a43325dd4ebaddcb729cd826fa32b2e944d67918d821284797999",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        " Chicago, IL 60640 Mondays: 5:00–9:00 PM ( Dinner served at 7:00",
+        " PM) 11:00 AM–4:00 PM (Lunch served at 12:30 PM) 09/0"
+      ]
     },
     "https://www.archchicago.org/web/chicago-catholic/chicagoland/-/article/2024/01/17/catholic-worker-house-serving-uptown-community-for-50-yea-1": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "francis"
       ],
       "hash": "ea42817e05447f05946f8daca9898503dcf1007c798e333b1a7a87284ea67c64",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "y for 50 years Jan 17, 2024 11:51:00 PM Catholic Worker house ser",
+        ". On Saturdays from noon to 9 p.m., guests come in and out for a "
+      ]
     },
     "https://www.chicagosfoodbank.org/locations/st-thomas-of-canterbury/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "thomas"
       ],
       "hash": "63474fd71ee956d630757fc3d4cf3e3bf8022818e1be6410e70e6694a3c9e5dc",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "rogram 773-878-5507 Tuesday 5:30 PM - 6:30 PM Friday 5:30 PM - 6:30",
+        " PM 773-878-5507 Monday 9:00 AM - 11:30 AM Thursday 9:00 AM - 1",
+        "1:30 AM Use our map to search by zip co"
+      ]
     },
     "https://friendshipcenterchicago.org/contact/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "friendship"
       ],
       "hash": "2254faab0dd72d71af279102c98f0ea1d94563f69e6d9edf14e211be381fb365",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        ": 773-907-6388 Monday: 12 – 4 p.m. Tuesday: 3 – 7 p.m. Thursday: ",
+        "12 – 4 p.m. / Hot Meals 6 – 7:30 p.m., until supplies last Friday: 1",
+        "2 – 4 p.m. 3rd Saturday of every month, 9",
+        " – 11 a.m. 2711 W. Lawrence Ave. 773-907-"
+      ]
     },
     "https://careforfriends.org/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "care-lp",
         "care-edge",
         "care-south"
       ],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": null,
+      "snippets": [
+        "s & Saturdays 🍽️ Hot Meals: 10:30 a.m.–12:30 p.m. 🛒 Food Pantry: 11:0",
+        "0 a.m.–1:00 p.m. 5749 N. Kenmore Avenue Thursda",
+        "🍽️ Hot Meals & Food Pantry: 10:30 a.m.–12:30 p.m. 1936 S. Michigan Av",
+        "enue Sundays 🍽️ Hot Meals: 6:45–8:30 p.m. 990 Package_ 2024 Mea",
+        "hur: 5749 N. Kenmore Avenue 10:30am-12:30pm 530 W. Fullerton Parkwa"
+      ],
+      "hash": "2b63154fcc3ef155e3ce0923b016111559d0eefe58f95cecd170ce2cc40c9e2b",
+      "success": "2026-12-16T20:43+00:00"
     },
     "https://fourthchurch.org/meals/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "fourth-dinner",
         "fourth-lunch",
         "fourth-mon"
       ],
       "hash": "d6210048f9585414b76ffd2fd0713267949c9460880bb2158949b6674c41341d",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "ining room service Sundays, 4:00–5:30 p.m. Monday Night Supper H",
+        "rth LaSalle Street Mondays, 5:00–5:45 p.m. Bag Lunches Cold sack",
+        "Tuesday–Thursday : Dine in, 11:30 a.m.–1:00 p.m. Friday : Grab-and-go",
+        ", 9:30–11:30 a.m. Meals Ministry is powered by v"
+      ]
     },
     "https://www.repcassidy.com/food-assistance": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "ezra",
         "ubc"
       ],
       "hash": "e692f91748ed3fe7f18ca83eb28ee8b0cad2907dfef04c811e072b0376ef1ada",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "02 5840 N Broadway Monday 4-6 PM Wednesday 9am-12pm Saturday 9am",
+        "-1pm 1545 W Morse Tuesdays 12:00 pm-2:00pm Thursdays 3pm-6pm 773-76",
+        "82 5749 N KENMORE THURSDAYS 10:30 AM - 12:30 PM Meals on Wheels Meal",
+        "eal To-Go hours: Daily from 12:00PM- 2:00PM Food Pantry: Pickup Onl",
+        "y Wednesday’s 3:00PM- 5:00PM Produce Mobile: 3rd Monday of t",
+        "he Month, 10AM- 12PM & 2PM- 3PM 4628 N. Clifton, Chicago 60640 ",
+        "Food Pantry Every Wednesday 9:30AM- 11:30AM 3533 W. North Ave. Fir",
+        "r Monday, Wednesday, Friday 11:00 AM– 2:00 PM 1735 W Greenleaf Ave (",
+        "773) 739-9255 Tuesdays 3PM- 7PM Fridays 10AM- 12PM 7648 N. Paul",
+        "reet (773) 262-6622 Mondays 1:00PM – 3:00PM Wednesdays 9:00AM – 11",
+        ":30AM St. Thomas of Canterbury - Comm",
+        " Hours: Monday and Thursday 9:00AM- 11:30AM Soup Kitchen Hours: Tu",
+        "esday and Friday 5:30PM- 6:30PM 3945 N. Sheridan Rd. Monday, We",
+        "dnesday, Friday, Saturday: 11:00AM – 3:00PM Thursday: 4:00PM – 7:0",
+        "50 N Hermitage Ave Tuesday: 5:30PM- 7:30PM Thursday at dismissal t",
+        ", Tuesday and Thursday from 5:30PM- 7:30PM Sunday Brunch: 10:30AM-",
+        "12:30PM Uptown Baptist Church - Communi",
+        " Tuesday, Thursday, Friday: 2PM Wednesday: 9AM Monday Edgewater",
+        "y Market 5917 N. Broadway 3-7 p.m. Tuesday 2301 W. Leland Ave. 7 ",
+        "on 3400 N. Southport Ave. 3-7 p.m. 1500 W. Winona Ave. 3-7 p.m. 1",
+        "817 N. Clark St. 7 a.m. - 1 p.m. 11100 S. Cottage Grove Ave. 7 ",
+        "1257-1320 W. Sunnyside Ave. 2:30-7 p.m. Thursday 5610 W. Lake St",
+        ". 1-6 p.m. 2301 W. Leland Ave. 7 a.m. - N",
+        "oon 1722 N. Ashland Ave. 4-8 p.m. 1400 E. 61st St. 9 a.m - 2 p.m",
+        ". 1817 N. Clark St. 7 a.m. - 1 p.m. 900 W. Monroe St. 8 a",
+        ".m. - 1 p.m. 13323 S. Green Bay Ave. 9 a.m.",
+        " - 1 p.m. 5555 W. North Ave. Noon - 5 p.",
+        "m. 4100 N. Damen Ave. 8 a.m. - 1 p.m. 4444 S. Marshfield Av",
+        "e. 11 a.m. - 3 p.m. Sunday Glenwood Sunday Market ",
+        "6960 N. Glenwood Ave. 9 a.m. - 2 p.m. 2400 N. Kedzie Blvd. ",
+        "9 a.m. - 3 p.m. 1425 N. Damen Ave. 8 a.m. - 2 ",
+        "Morse Ave Monday - Thursday 9 am - 5 pm Fridays Phone: (773) 784"
+      ]
     },
     "https://search.211illinois.org/search/b0206b1a-2a66-5c66-bb0d-3b037fc92011": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "ezra"
       ],
       "hash": "a805b045fda55de815844a228e88d741f570cb345da17f205b63c9da8579e441",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "enue, Chicago, IL 60640 Mon 6:00pm - 7:00pm Tue 6:00pm - 7:00pm Th",
+        "u 6:00pm - 7:00pm Sun 11:00am - 12:00pm (773) 275-0866 (773) "
+      ]
     },
     "https://www.uptownbaptistchurch.com/taste4grace": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "f8297291dd68d277efbbd9eaa53383a0184ea021f0ef846e987802245c540e41",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": []
     },
     "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "harvest",
         "thomas",
@@ -110,49 +184,108 @@
         "teresa"
       ],
       "hash": "bfe78a592192be6fbef76c15bb0ab1fbbe6b4866bbec8a663e98ea07b1abbac4",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "6-0226 Cook county Thursday 2:30 pm – 4:30 pm United Church of Roge",
+        "761-2500 Cook county Sunday 4:00 pm – 6:00 pm The Seeds Center of M",
+        "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm St. Thomas of Canterbu",
+        "5507 Cook county Tu and Fri 5:30 pm – 6:30 pm St. Teresa of Avila P",
+        "528-6650 Cook county Friday 4:00 pm – 6:00 pm St. Stephen AME churc",
+        "6-7009 Cook county Wed.&Thu 4:00 pm – 6:00 pm St. Pius Parish Pantr",
+        "7887 Cook county M, Fr,&Sat 12:30 pm – 1:30 pm Shepherd’s Hope 838 W",
+        "-3336 Cook County M,W, &Fri 12 pm – 2 pm Second Faith Temple 424 ",
+        "624-0799 Cook county Friday 6:00 pm – 8:00 pm All Saints Epis. Chur",
+        "69-0282 Cook county Tuesday 5:30 pm – 7:30 pm St. Stanislaus Koska ",
+        "-8300 Cook county Mon-Thurs 11:30 am – 12:30 pm Open Arms Ministry 2",
+        "3210 Cook county Tu, Wed,Th 10 am- 11:30 am &12 pm – 1:30 pm New ",
+        " Cook county Sat & Sun Sat- 11am – 2:00 pm and Sun- 1:00 pm – 3:",
+        "00 pm Matthew House Soup Kit. 3728 S ",
+        "36-6628 Cook county Mon-Fri 8am – 9 am and 12pm-1 pm Kenwood UC",
+        "ok county M, T, Th, and Fri 9:30 am – 10:00 am and 12:00 pm – 1:00 ",
+        "73-373-2909 Cook county Wed 11:00 a.m. – 1:00 pm Holy Name of Mary 14",
+        "73-238-6800 Cook county Wed 3:30 pm – 5:30 pm Fraternite Notre Dame",
+        "-0101 Cook county Mon-Thurs 11:00 a.m. – 1:00 pm Fourth Presbyterian ",
+        " X2294 Downtown Chi. Sunday 4:00 pm – 6:00 pm Fourth Presbyterian C",
+        "94 Downtown Chi. Tues-Thurs 12:00pm – 1:00 pm FCHN Soup Kitchen 123",
+        "ok county M, T, Th, and Fri 12:00 pm- 1:00 pm Cornerstone Community ",
+        "3 Uptown, Edgwater Saturday 1:30 pm – 3:30 pm Cornerstone Community",
+        "-672-8715 Ford Heights Wed. 11:30 am – 1:30 pm Central American Mart",
+        "unty Sunday and Tuesday Sun-10:00 am – 11:30 am &Tues- 9am-10am Care",
+        "010 Cook county M, Th,& Sat 10:30 am – 1:00 pm Bryn Mawr Comm. Fonda",
+        "4-2403 60649&60619 Saturday 11:00 am – 1:00 pm Breaking Bread Minist",
+        "2-573-8836 Cook county Wed. 6:00pm – 7:00 pm Apostolic Pentecostal",
+        "81-6900 Cook county Tuesday 12:00pm – 3:00 pm Allen Metropolitan Ch",
+        "3-568-1200 Cook county Wed. 5:00 pm – 7:00 pm A Just Harvest 7649 N",
+        "2-2297 Cook county Sun-Fri. 12pm-2pm (to go meals)"
+      ]
     },
     "https://depaulchurch.org/elizabeth-ann-seton-food-pantry-and-sandwich-kitchen": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "seton"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://ststanschurch.org/providence-soup-kitchen": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "kostka"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://www.saintmarys.org/parishgroups": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "mary"
       ],
       "hash": "d4cb94615569a6c7a308da9f79f022fd0cb9e23910ca5b2303fdaf32cfecb914",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "hird Saturday of the month, 11:00 a.m. to 1:00 p.m., Bishop Hayes Roo",
+        "month in the church Mondays 7:00 pm Parish Hall This is a devotiona",
+        "cond Wednesday of the month 7:00pm Bishop Conway room First Wednes",
+        "day of the month 7:00pm Bishop Conway room All are welc",
+        "e to join us on Tuesdays at 7:00pm, no registration is necessary. ",
+        "econd and fourth Tuesday at 3:00 PM at the parish office. It takes ",
+        "us Locations on Tuesdays at 3:00pm Tuesdays from 7:00pm to 8:30pm.",
+        "in the church on Mondays at 7:00pm. The first Monday of the month ",
+        "parish office on Sundays at 11:30am, following the 10:30am Mass. Se",
+        " and fourth Friday of month 7:00 pm Parish Hall Soup Kitchen for mo",
+        "e needed on Wednesdays from 5:00pm - 7:30pm. Sack Meal Program for",
+        " off on Wednesdays, between 9:00am and 5:30pm at the parish office",
+        "y bag. Every Wednesday from 6:30 to 8:00 p.m. on the third floor"
+      ]
     },
     "https://ajustharvest.org/our-work/feeding-hungry-people/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "harvest"
       ],
       "hash": "87ee1c7f3c842c4f45efe9959ea28fab1f0041d69cf7b5870ce6b4892ae99cfa",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": []
     },
     "https://ravenswoodcommunityservices.org/food-pantry-community-kitchen/": {
-      "attempt": "2026-12-15T19:10+00:00",
+      "attempt": "2026-12-16T20:43+00:00",
       "programs": [
         "ravens"
       ],
       "hash": "544e60c15f2e43eab8d6ebdb574aaca9eee99704ec33800fa0e16c7ad324543c",
-      "success": "2026-12-15T19:10+00:00",
-      "error": null
+      "success": "2026-12-16T20:43+00:00",
+      "error": null,
+      "snippets": [
+        "-Go Hot Meals, Dine-In 6 to 7PM Every Tuesday, 5:30-7:30pm All ",
+        "eries every Tuesday between 5:30-7:30pm from our entrance at 455",
+        " dining area open between 6-7pm for neighbors who are looking f",
+        "rea. Every Tuesday, between 5:30 and 7:30pm All Saints’ Episcopa",
+        "cago, IL every Tuesday from 5:30-7:30pm 4550 N Hermitage Ave. Th",
+        "Ave. 773-769-0282 Tuesdays, 5:30-7:30pm distribution Entrance at",
+        "N. Hermitage Ave. Tuesdays, 5:30-7:30pm Carry out dinners availa",
+        "ng Hall seating available 6-7pm Ravenswood Community Services I"
+      ]
     }
   },
   "leads": {
