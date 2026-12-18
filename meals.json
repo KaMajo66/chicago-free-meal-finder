@@ -579,5 +579,98 @@
     "extra": "",
     "level": "Nourishing Hope · February 2025 / call first",
     "checked": "2026-12-13"
+  },
+  {
+    "id": "ev-mark",
+    "name": "St. Mark’s Episcopal Church",
+    "address": "1509 Ridge Ave, Evanston, IL",
+    "area": "Evanston",
+    "city": "Evanston",
+    "region": "suburb",
+    "modes": [
+      "CTA",
+      "Metra",
+      "Pace"
+    ],
+    "phone": "847-869-0370",
+    "access": "Walk-in",
+    "slots": [
+      {
+        "days": [
+          3
+        ],
+        "start": 660,
+        "end": 720
+      }
+    ],
+    "notes": "Community lunch. All are welcome. Call Interfaith Action to check holiday changes.",
+    "transit": "From Uptown, take the Red Line to Howard and transfer to the Purple Line. Check directions for the final stretch.",
+    "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+    "extra": "https://www.stmarksevanston.org/",
+    "kind": "Meal (format unconfirmed)",
+    "level": "Provider",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "ev-emet",
+    "name": "Beth Emet Synagogue",
+    "address": "1224 Dempster St, Evanston, IL",
+    "area": "Evanston",
+    "city": "Evanston",
+    "region": "suburb",
+    "modes": [
+      "CTA",
+      "Metra",
+      "Pace"
+    ],
+    "phone": "847-869-0370",
+    "access": "Walk-in",
+    "slots": [
+      {
+        "days": [
+          3
+        ],
+        "start": 1080,
+        "end": 1140
+      }
+    ],
+    "notes": "Dinner and a sack lunch for the next day. All are welcome. Call Interfaith Action to check holiday changes.",
+    "transit": "From Uptown, take the Red Line to Howard and transfer to the Purple Line. Check directions for the final stretch.",
+    "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+    "extra": "https://bethemet.org/act/soup-kitchen/",
+    "kind": "Dine-in",
+    "level": "Provider",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": "ev-paul",
+    "name": "St. Paul’s Lutheran Church",
+    "address": "1004 Greenwood St, Evanston, IL",
+    "area": "Evanston",
+    "city": "Evanston",
+    "region": "suburb",
+    "modes": [
+      "CTA",
+      "Metra",
+      "Pace"
+    ],
+    "phone": "847-869-0370",
+    "access": "Walk-in",
+    "slots": [
+      {
+        "days": [
+          0
+        ],
+        "start": 720,
+        "end": 780
+      }
+    ],
+    "notes": "Community lunch. All are welcome. Call Interfaith Action to check holiday changes.",
+    "transit": "From Uptown, take the Red Line to Howard and transfer to the Purple Line. Check directions for the final stretch.",
+    "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+    "extra": "",
+    "kind": "Meal (format unconfirmed)",
+    "level": "Provider",
+    "checked": "2026-12-17"
   }
 ]

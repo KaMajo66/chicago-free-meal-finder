@@ -22,7 +22,7 @@ def key(s):
     return re.sub('[^a-z0-9]', '', unicodedata.normalize('NFKD',s.lower()))
 
 def street(s):
-    s = re.split(r',|\b60\d{3}\b|\bchicago\b',s.lower())[0]
+    s = re.split(r',|\b60\d{3}\b',s.lower())[0]
     s = re.sub(r'\b(north|south|east|west)\b',lambda m:m[0][0],s)
     return key(re.sub(r'\b(street|st|avenue|ave|road|rd|drive|dr|boulevard|blvd|parkway|pkwy|place|pl)\.?\s*$','',s))
 
@@ -54,11 +54,31 @@ class Page(HTMLParser):
         self.lines.append(s)
         if self.cell is not None: self.cell.append(s)
 
+evanston=next(r['source'] for r in meals if r['id']=='ev-paul')
+# Interfaith Action lists recurring meals in a Sunday-first calendar.
+sites={'Second Baptist':'1717 Benson Ave','Ebenezer AME':'1109 Emerson St',
+       'First Congregational':'1417 Hinman Ave','First Presbyterian':'1427 Chicago Ave',
+       'Hemenway United Methodist':'933 Chicago Ave','First United Methodist':'516 Church St'}
+
 def candidates(url,page):
+    if url==evanston:
+        rows=[r for r in page.rows if len(r)==8 and key(r[0]) in ('lunch','dinner')]
+        if len(rows)<2 or not any(len(r)==8 and key(r[1])=='sunday' for r in page.rows):
+            raise ValueError('Evanston calendar unavailable')
+        for name,addr in sites.items():
+            windows=[]
+            for r in rows:
+                for day,cell in zip('Sun Mon Tue Wed Thu Fri Sat'.split(),r[1:]):
+                    match=re.search(re.escape(name)+r'\s*([0-9: .–—-]+(?:[ap]\.?m\.?)(?:\s*[-–—]\s*[0-9: ]+[ap]\.?m\.?)?)',cell,re.I)
+                    if match: windows.append(day+' '+match[1])
+            if windows: yield name,addr+', Evanston, IL','', ' / '.join(windows)
+        return
     if url==county:
         if not any(len(r)>=9 and r[2].lower()=='chicago' for r in page.rows):
             raise ValueError('County table unavailable')
         for r in page.rows:
+            if len(r)>=9 and r[2].lower()=='evanston' and (not r[4] or r[4].startswith('602')):
+                yield r[0],r[1]+', Evanston, IL',r[5], ' '.join(r[7:9])
             if len(r)>=9 and r[2].lower()=='chicago':
                 if r[4] and not r[4].startswith(('606','60707','60827')): continue
                 if key(r[0])=='ststanislauskoska' and street(r[1])=='1351wevergreen': continue
@@ -75,13 +95,15 @@ def discover(pages):
     found={}
     for url,p in pages.items():
         for name,address,phone,hours in candidates(url,p):
+            ev='Evanston, IL' in address
             k=street(address)
             if not re.match(r'^\d+(?:-\d+)?\s',address) or not k: continue
             if re.search('pantry|grocery',name,re.I) and not re.search('meal|soup kitchen',name,re.I): continue
-            if any(k==street(r['address']) or key(name)==key(r['name']) for r in meals+excluded): continue
+            if any(('Evanston, IL' in r['address'])==ev and (k==street(r['address']) or key(name)==key(r['name'])) for r in meals+excluded): continue
+            if ev: k='ev-'+k
             number=re.sub(r'\D','',phone)[-10:]
             if len(number)==10 and any(number==re.sub(r'\D','',r['phone'])[-10:] for r in meals): continue
-            found.setdefault(k,dict(id=digest(k)[:16],name=name,address=address+', Chicago, IL',
+            found.setdefault(k,dict(id=digest(k)[:16],name=name,address=address if ev else address+', Chicago, IL',
                 phone=phone,hours=hours,source=url,status='Verify free prepared meals, eligibility and hours'))
     return found
 
@@ -113,14 +135,16 @@ def run(weekly,fetch=download):
         item.update(attempt=now,programs=ids)
         try:
             p=fetch(url)
-            if url in (county,cassidy):
+            if url in (county,cassidy,evanston):
                 list(candidates(url,p))
                 if weekly:
                     fresh=discover({url:p})
                     leads={k:v for k,v in leads.items() if v['source']!=url}
                     leads.update(fresh)
             if url==county:
-                text=' '.join(' '.join(r) for r in p.rows if len(r)>=9 and r[2].lower()=='chicago')
+                text=' '.join(' '.join(r) for r in p.rows if len(r)>=9 and r[2].lower() in ('chicago','evanston'))
+            elif url==evanston:
+                text=' '.join(' '.join(r) for r in p.rows if len(r)==8 and key(r[0]) in ('lunch','dinner'))
             else:
                 text=' '.join(x for x in p.lines if re.search(
                     r'meal|soup|serving|clos|cancel|holiday|breakfast|lunch|supper|dinner|\d[:.]\d\d|\d\s*[ap]\.?m|\d{3}[-.) ]|\b(mon|tues|wed|thurs|fri|sat|sun)day',x,re.I))
@@ -145,3 +169,4 @@ if __name__=='__main__':
     failed=sum(bool(x['error']) for x in report['sources'].values())
     print(len(report['sources']),'sources,',failed,'unavailable,',len(report['leads']),'leads')
     if failed: print('::warning::Some sources unavailable. See review.json.')
+

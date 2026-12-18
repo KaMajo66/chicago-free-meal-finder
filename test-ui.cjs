@@ -6,10 +6,10 @@ global.Option=class{};global.localStorage={getItem:k=>storage[k],setItem:(k,v)=>
 eval(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0]+
 `
 const submit=()=>$('form').onsubmit({preventDefault(){}});
-assert.equal(all().length,15);assert.equal(all().reduce((n,r)=>n+r.slots.reduce((m,s)=>m+s.days.length,0),0),36);$('more').checked=true;render();assert.equal(all().length,21);
-$("more").checked=false;render();assert.equal($("count").textContent,"15 meal programs");for(let d=0;d<7;d++){ $("day").value=String(d);render(); console.log(d,$("count").textContent); } $("more").checked=true;
+assert.equal(all().length,18);assert.equal(all().reduce((n,r)=>n+r.slots.reduce((m,s)=>m+s.days.length,0),0),39);$('more').checked=true;render();assert.equal(all().length,24);
+$("more").checked=false;render();assert.equal($("count").textContent,"18 meal programs");for(let d=0;d<7;d++){ $("day").value=String(d);render(); console.log(d,$("count").textContent); } $("more").checked=true;
 assert.deepEqual(BASE,JSON.parse(fs.readFileSync('meals.json','utf8')));
-assert.equal(migrate([...BASE,{...BASE.find(r=>r.id==='ubc'),id:'local-old',name:'Uptown Baptist Church',address:'1011 West Wilson Avenue, Chicago, IL 60640'}]).length,21);
+assert.equal(migrate([...BASE,{...BASE.find(r=>r.id==='ubc'),id:'local-old',name:'Uptown Baptist Church',address:'1011 West Wilson Avenue, Chicago, IL 60640'}]).length,24);
 assert.equal(blocked({id:'new',name:'Alternative',address:'1458 South Canal Street, Chicago'}),true);
 assert.equal(overlaps({start:540,end:null},0,660),true);
 assert.equal(overlaps({start:840,end:null},0,660),false);
@@ -24,10 +24,12 @@ review=JSON.parse(fs.readFileSync('review.json','utf8'));reviewPanel();
 if(leads.some(x=>verifiedLeads[x.id]?.hours)){
  const i=leads.findIndex(x=>verifiedLeads[x.id]?.hours);
  $('reports').onclick({target:{closest:()=>({dataset:{lead:String(i)}})}});
- const expectedId='lead-'+leads[i].id;submit();assert.equal(all().length,22);assert.equal(custom[0].id,expectedId);
+ const expectedId='lead-'+leads[i].id;submit();assert.equal(all().length,25);assert.equal(custom[0].id,expectedId);
  custom=[];clearForm();
 }
-const total=BASE.length;
+$('cityFilter').value='Evanston';$('day').value='3';render();assert.equal($('count').textContent,'2 meal programs');
+$('day').value='0';render();assert.equal($('count').textContent,'1 meal program');$('reset').onclick();
+$('more').checked=true;const total=BASE.length;
 for(const record of BASE){
  fill(record);
  assert.equal($('submitProgram').textContent,'Save changes');
@@ -42,3 +44,4 @@ for(const record of BASE){
 assert.equal(JSON.parse(storage['meal-custom-nh-v2']).length,total);
 console.log(total,'records successfully edited and resubmitted without duplicates');
 `);
+
