@@ -1,24 +1,24 @@
 {
-  "checked": "2026-12-17T17:35+00:00",
-  "discoveryAttempt": "2026-12-15T19:10+00:00",
+  "checked": "2026-12-18T02:54+00:00",
+  "discoveryAttempt": "2026-12-18T02:54+00:00",
   "sources": {
     "https://www.uptownbaptistchurch.com/inchicago": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "e5a87866e79899fc4e03c15cd5031d2beb0567c3a37fc7e353477e6c5b8e2e90",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": []
     },
     "https://francishousechicago.org/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "francis"
       ],
       "hash": "28cdfadf511a43325dd4ebaddcb729cd826fa32b2e944d67918d821284797999",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         " Chicago, IL 60640 Mondays: 5:00–9:00 PM ( Dinner served at 7:00",
@@ -26,12 +26,12 @@
       ]
     },
     "https://www.archchicago.org/web/chicago-catholic/chicagoland/-/article/2024/01/17/catholic-worker-house-serving-uptown-community-for-50-yea-1": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "francis"
       ],
       "hash": "ea42817e05447f05946f8daca9898503dcf1007c798e333b1a7a87284ea67c64",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "y for 50 years Jan 17, 2024 11:51:00 PM Catholic Worker house ser",
@@ -39,12 +39,12 @@
       ]
     },
     "https://www.chicagosfoodbank.org/locations/st-thomas-of-canterbury/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "thomas"
       ],
       "hash": "63474fd71ee956d630757fc3d4cf3e3bf8022818e1be6410e70e6694a3c9e5dc",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "rogram 773-878-5507 Tuesday 5:30 PM - 6:30 PM Friday 5:30 PM - 6:30",
@@ -53,7 +53,7 @@
       ]
     },
     "https://friendshipcenterchicago.org/contact/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "friendship"
       ],
@@ -68,7 +68,7 @@
       ]
     },
     "https://careforfriends.org/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "care-lp",
         "care-edge",
@@ -83,17 +83,17 @@
         "hur: 5749 N. Kenmore Avenue 10:30am-12:30pm 530 W. Fullerton Parkwa"
       ],
       "hash": "2b63154fcc3ef155e3ce0923b016111559d0eefe58f95cecd170ce2cc40c9e2b",
-      "success": "2026-12-17T17:35+00:00"
+      "success": "2026-12-18T02:54+00:00"
     },
     "https://fourthchurch.org/meals/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "fourth-dinner",
         "fourth-lunch",
         "fourth-mon"
       ],
       "hash": "d6210048f9585414b76ffd2fd0713267949c9460880bb2158949b6674c41341d",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "ining room service Sundays, 4:00–5:30 p.m. Monday Night Supper H",
@@ -103,13 +103,13 @@
       ]
     },
     "https://www.repcassidy.com/food-assistance": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "ezra",
         "ubc"
       ],
       "hash": "e692f91748ed3fe7f18ca83eb28ee8b0cad2907dfef04c811e072b0376ef1ada",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "02 5840 N Broadway Monday 4-6 PM Wednesday 9am-12pm Saturday 9am",
@@ -147,12 +147,12 @@
       ]
     },
     "https://search.211illinois.org/search/b0206b1a-2a66-5c66-bb0d-3b037fc92011": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "ezra"
       ],
       "hash": "a805b045fda55de815844a228e88d741f570cb345da17f205b63c9da8579e441",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "enue, Chicago, IL 60640 Mon 6:00pm - 7:00pm Tue 6:00pm - 7:00pm Th",
@@ -160,17 +160,17 @@
       ]
     },
     "https://www.uptownbaptistchurch.com/taste4grace": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "f8297291dd68d277efbbd9eaa53383a0184ea021f0ef846e987802245c540e41",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": []
     },
     "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "harvest",
         "thomas",
@@ -183,13 +183,14 @@
         "kostka",
         "teresa"
       ],
-      "hash": "bfe78a592192be6fbef76c15bb0ab1fbbe6b4866bbec8a663e98ea07b1abbac4",
-      "success": "2026-12-17T17:35+00:00",
+      "hash": "20b6e268b8becbcfe8109296d66978656582611035cceb7a9afdbe231010adc9",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "6-0226 Cook county Thursday 2:30 pm – 4:30 pm United Church of Roge",
         "761-2500 Cook county Sunday 4:00 pm – 6:00 pm The Seeds Center of M",
-        "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm St. Thomas of Canterbu",
+        "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm First Presbyterian Chu",
+        "4-1472 Cook county Saturday 11:30 am-1:00pm St. Thomas of Canterbury",
         "5507 Cook county Tu and Fri 5:30 pm – 6:30 pm St. Teresa of Avila P",
         "528-6650 Cook county Friday 4:00 pm – 6:00 pm St. Stephen AME churc",
         "6-7009 Cook county Wed.&Thu 4:00 pm – 6:00 pm St. Pius Parish Pantr",
@@ -218,29 +219,32 @@
         "81-6900 Cook county Tuesday 12:00pm – 3:00 pm Allen Metropolitan Ch",
         "3-568-1200 Cook county Wed. 5:00 pm – 7:00 pm A Just Harvest 7649 N",
         "2-2297 Cook county Sun-Fri. 12pm-2pm (to go meals)"
-      ]
+      ],
+      "changed": "2026-12-18T02:54+00:00",
+      "before": "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm St. Thomas of Canterbu",
+      "after": "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm First Presbyterian Chu · 4-1472 Cook county Saturday 11:30 am-1:00pm St. Thomas of Canterbury"
     },
     "https://depaulchurch.org/elizabeth-ann-seton-food-pantry-and-sandwich-kitchen": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "seton"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://ststanschurch.org/providence-soup-kitchen": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "kostka"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://www.saintmarys.org/parishgroups": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "mary"
       ],
       "hash": "d4cb94615569a6c7a308da9f79f022fd0cb9e23910ca5b2303fdaf32cfecb914",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "hird Saturday of the month, 11:00 a.m. to 1:00 p.m., Bishop Hayes Roo",
@@ -259,22 +263,22 @@
       ]
     },
     "https://ajustharvest.org/our-work/feeding-hungry-people/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "harvest"
       ],
       "hash": "87ee1c7f3c842c4f45efe9959ea28fab1f0041d69cf7b5870ce6b4892ae99cfa",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": []
     },
     "https://ravenswoodcommunityservices.org/food-pantry-community-kitchen/": {
-      "attempt": "2026-12-17T17:35+00:00",
+      "attempt": "2026-12-18T02:54+00:00",
       "programs": [
         "ravens"
       ],
       "hash": "544e60c15f2e43eab8d6ebdb574aaca9eee99704ec33800fa0e16c7ad324543c",
-      "success": "2026-12-17T17:35+00:00",
+      "success": "2026-12-18T02:54+00:00",
       "error": null,
       "snippets": [
         "-Go Hot Meals, Dine-In 6 to 7PM Every Tuesday, 5:30-7:30pm All ",
@@ -286,6 +290,61 @@
         "N. Hermitage Ave. Tuesdays, 5:30-7:30pm Carry out dinners availa",
         "ng Hall seating available 6-7pm Ravenswood Community Services I"
       ]
+    },
+    "https://interfaithactionofevanston.org/what-we-do/services/": {
+      "attempt": "2026-12-18T02:54+00:00",
+      "programs": [
+        "ev-mark",
+        "ev-emet",
+        "ev-paul"
+      ],
+      "snippets": [
+        "unch St. Paul’s Lutheran 12-1 PM A Just Harvest 12-2 PM Second B",
+        "aptist 12-1 PM A Just Harvest 12-2 PM Ebenezer",
+        " AME 11 AM-1 PM Second Baptist 12-1 PM A Just H",
+        "arvest 12-2 PM St. Mark’s Episcopal 11 AM-12 P",
+        "M A Just Harvest 12-2 PM Ebenezer AME 11 AM-1 PM A Just ",
+        "Harvest 12-2 PM First Congregational 12-1 PM A ",
+        "Just Harvest 12-2 PM First Presbyterian 11:30 AM-12:",
+        "30 PM A Just Harvest 12-2 PM Dinner   Hemenway United Method",
+        "ist 3:30-5:00 PM Beth Emet Synagogue 6-7 PM Firs",
+        "t United Methodist 6-7 PM  "
+      ],
+      "hash": "31072a7e60c36aac3419775c089b1db581203965cd2ef3a49555e4475d866647",
+      "success": "2026-12-18T02:54+00:00",
+      "error": null
+    },
+    "https://www.stmarksevanston.org/": {
+      "attempt": "2026-12-18T02:54+00:00",
+      "programs": [
+        "ev-mark"
+      ],
+      "snippets": [
+        "enu 2026 Christmas Services 7 PM | 4 PM | 9 PM | 10 AM | Christm",
+        " Matthew’s, 2120 Lincoln St 9:30 AM | Sunday Worship 8:00 am • The ",
+        "Lady Chapel 10:00 am • Main Sanctuary Sunday, Decemb",
+        "er 20, 2026 9:00am • Sunday Forum Series: “Prophet",
+        "s” (Parlor) 9:00am • Choir Rehearsal (Choir Room) ",
+        "11:15am • Coffee Hour (Parlor) Join us ",
+        "virtually at 8 AM every Wednesday as we pray for ",
+        "7) 864-4806 Monday – Friday 7 AM - 11 AM Wednesday Lunch 11 AM -",
+        " 12 PM Sunday 8 AM - 11 AM Monday – Friday"
+      ],
+      "hash": "e9482470b1f29c4aeeb70cfe8a3de9cc443154b276ff6b7117b0802032ffb096",
+      "success": "2026-12-18T02:54+00:00",
+      "error": null
+    },
+    "https://bethemet.org/act/soup-kitchen/": {
+      "attempt": "2026-12-18T02:54+00:00",
+      "programs": [
+        "ev-emet"
+      ],
+      "snippets": [
+        "47-869-4230 Monday-Thursday 8:30 a.m.-5:00 p.m. Friday 8:30 p.m-3:00"
+      ],
+      "hash": "1a38f65f0665f26d9ed79a198edaf083a7312eb2d451582183e6ee0312817878",
+      "success": "2026-12-18T02:54+00:00",
+      "error": null
     }
   },
   "leads": {
@@ -296,6 +355,15 @@
       "phone": "773-786-0226",
       "hours": "Thursday 2:30 pm – 4:30 pm",
       "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-1427chicago": {
+      "id": "c132b5551c41a593",
+      "name": "First Presbyterian",
+      "address": "1427 Chicago Ave, Evanston, IL",
+      "phone": "",
+      "hours": "Sat 11:30 AM-12:30 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
       "status": "Verify free prepared meals, eligibility and hours"
     },
     "424e49th": {
@@ -350,6 +418,51 @@
       "phone": "773-568-1200",
       "hours": "Wed. 5:00 pm – 7:00 pm",
       "source": "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-1717benson": {
+      "id": "919c7ccab8b9f209",
+      "name": "Second Baptist",
+      "address": "1717 Benson Ave, Evanston, IL",
+      "phone": "",
+      "hours": "Mon 12-1 PM / Tue 12-1 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-1109emerson": {
+      "id": "73a9c90a49e4477a",
+      "name": "Ebenezer AME",
+      "address": "1109 Emerson St, Evanston, IL",
+      "phone": "",
+      "hours": "Tue 11 AM-1 PM / Thu 11 AM-1 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-1417hinman": {
+      "id": "f64dba1e8592046f",
+      "name": "First Congregational",
+      "address": "1417 Hinman Ave, Evanston, IL",
+      "phone": "",
+      "hours": "Fri 12-1 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-933chicago": {
+      "id": "f127f83cc186e24e",
+      "name": "Hemenway United Methodist",
+      "address": "933 Chicago Ave, Evanston, IL",
+      "phone": "",
+      "hours": "Tue 3:30-5:00 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
+      "status": "Verify free prepared meals, eligibility and hours"
+    },
+    "ev-516church": {
+      "id": "f0344aa7b1f1f438",
+      "name": "First United Methodist",
+      "address": "516 Church St, Evanston, IL",
+      "phone": "",
+      "hours": "Thu 6-7 PM",
+      "source": "https://interfaithactionofevanston.org/what-we-do/services/",
       "status": "Verify free prepared meals, eligibility and hours"
     }
   }
