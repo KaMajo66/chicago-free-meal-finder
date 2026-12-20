@@ -1,10 +1,22 @@
 global.window={addEventListener(){}};global.location={protocol:"file:"};
 const assert=require('node:assert/strict'),fs=require('fs');
 const nodes={},storage={};
-global.document={getElementById:id=>nodes[id]??={value:({day:'all',access:'any',time:'any',kind:'any'})[id]||'',add(){},addEventListener(){},scrollIntoView(){},reset(){}}};
+global.document={getElementById:id=>nodes[id]??={value:({day:'all',access:'any',time:'any',kind:'any'})[id]||'',add(){},focus(){},setAttribute(){},addEventListener(){},scrollIntoView(){},reset(){}}};
 global.Option=class{};global.localStorage={getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v};global.confirm=()=>true;global.setInterval=()=>{};
 eval(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0]+
 `
+assert.equal($('linkPanel').hidden,true);
+$('linkTab').onclick();
+assert.equal($('freePanel').hidden,true);
+assert.equal(new Set(restaurants.map(r=>r[1])).size,23);
+assert.equal($('rmpCards').innerHTML.split('Transit directions').length-1,23);
+$('rmpZip').value='60624';$('rmpZip').onchange();
+assert.match($('rmpStatus').textContent,/^3 of/);
+$('rmpSearch').value='JJ';$('rmpSearch').oninput();
+assert.match($('rmpStatus').textContent,/No matches/);
+$('freeTab').onclick();assert.equal($('freePanel').hidden,false);
+assert.equal($('rmpZip').value,'60624');
+$('rmpClear').onclick();assert.match($('rmpStatus').textContent,/^23 of/);
 const submit=()=>$('form').onsubmit({preventDefault(){}});
 assert.equal(all().length,18);assert.equal(all().reduce((n,r)=>n+r.slots.reduce((m,s)=>m+s.days.length,0),0),39);$('more').checked=true;render();assert.equal(all().length,24);
 $("more").checked=false;render();assert.equal($("count").textContent,"18 meal programs");for(let d=0;d<7;d++){ $("day").value=String(d);render(); console.log(d,$("count").textContent); } $("more").checked=true;
@@ -44,4 +56,3 @@ for(const record of BASE){
 assert.equal(JSON.parse(storage['meal-custom-nh-v2']).length,total);
 console.log(total,'records successfully edited and resubmitted without duplicates');
 `);
-
