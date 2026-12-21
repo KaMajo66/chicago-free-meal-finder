@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-20T17:32+00:00",
+  "checked": "2026-12-21T20:44+00:00",
   "discoveryAttempt": "2026-12-20T17:32+00:00",
   "sources": {
     "https://www.uptownbaptistchurch.com/inchicago": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "d2369d629a0aca49d8b7c4b8edb454431a5af241c46db66f4638fb3f0b3929cf",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [],
       "changed": "2026-12-19T16:27+00:00",
@@ -16,12 +16,12 @@
       "after": ""
     },
     "https://francishousechicago.org/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "francis"
       ],
       "hash": "c0ff79084982dc41e5bfc6055b53c84ceeab569d5ec647062ea5dc47bdca7bfe",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         " Chicago, IL 60640 Mondays: 5:00–9:00 PM 11:00 AM–3:00 PM 09/08/"
@@ -31,12 +31,12 @@
       "after": " Chicago, IL 60640 Mondays: 5:00–9:00 PM 11:00 AM–3:00 PM 09/08/"
     },
     "https://www.archchicago.org/web/chicago-catholic/chicagoland/-/article/2024/01/17/catholic-worker-house-serving-uptown-community-for-50-yea-1": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "francis"
       ],
       "hash": "ea42817e05447f05946f8daca9898503dcf1007c798e333b1a7a87284ea67c64",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "y for 50 years Jan 17, 2024 11:51:00 PM Catholic Worker house ser",
@@ -44,12 +44,12 @@
       ]
     },
     "https://www.chicagosfoodbank.org/locations/st-thomas-of-canterbury/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "thomas"
       ],
       "hash": "63474fd71ee956d630757fc3d4cf3e3bf8022818e1be6410e70e6694a3c9e5dc",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "rogram 773-878-5507 Tuesday 5:30 PM - 6:30 PM Friday 5:30 PM - 6:30",
@@ -58,7 +58,7 @@
       ]
     },
     "https://friendshipcenterchicago.org/contact/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "friendship"
       ],
@@ -73,7 +73,7 @@
       ]
     },
     "https://careforfriends.org/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "care-lp",
         "care-edge",
@@ -88,17 +88,17 @@
         "hur: 5749 N. Kenmore Avenue 10:30am-12:30pm 530 W. Fullerton Parkwa"
       ],
       "hash": "2b63154fcc3ef155e3ce0923b016111559d0eefe58f95cecd170ce2cc40c9e2b",
-      "success": "2026-12-20T17:32+00:00"
+      "success": "2026-12-21T20:44+00:00"
     },
     "https://fourthchurch.org/meals/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "fourth-dinner",
         "fourth-lunch",
         "fourth-mon"
       ],
       "hash": "d6210048f9585414b76ffd2fd0713267949c9460880bb2158949b6674c41341d",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "ining room service Sundays, 4:00–5:30 p.m. Monday Night Supper H",
@@ -108,13 +108,13 @@
       ]
     },
     "https://www.repcassidy.com/food-assistance": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ezra",
         "ubc"
       ],
       "hash": "e692f91748ed3fe7f18ca83eb28ee8b0cad2907dfef04c811e072b0376ef1ada",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "02 5840 N Broadway Monday 4-6 PM Wednesday 9am-12pm Saturday 9am",
@@ -152,12 +152,12 @@
       ]
     },
     "https://search.211illinois.org/search/b0206b1a-2a66-5c66-bb0d-3b037fc92011": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ezra"
       ],
       "hash": "a805b045fda55de815844a228e88d741f570cb345da17f205b63c9da8579e441",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "enue, Chicago, IL 60640 Mon 6:00pm - 7:00pm Tue 6:00pm - 7:00pm Th",
@@ -165,12 +165,12 @@
       ]
     },
     "https://www.uptownbaptistchurch.com/taste4grace": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ubc"
       ],
       "hash": "d671d589b149f5d75be8c53c580099b677e3bdbd0c4e7607db390bdc486b6aec",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [],
       "changed": "2026-12-19T16:27+00:00",
@@ -178,7 +178,7 @@
       "after": ""
     },
     "https://cookcountysheriffil.gov/evictions/social-services/emergency-food-soup-kitchens/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "harvest",
         "thomas",
@@ -193,7 +193,7 @@
       ],
       "hash": "20b6e268b8becbcfe8109296d66978656582611035cceb7a9afdbe231010adc9",
       "success": "2026-12-20T17:32+00:00",
-      "error": null,
+      "error": "HTTP Error 403: Forbidden",
       "snippets": [
         "6-0226 Cook county Thursday 2:30 pm – 4:30 pm United Church of Roge",
         "761-2500 Cook county Sunday 4:00 pm – 6:00 pm The Seeds Center of M",
@@ -233,26 +233,26 @@
       "after": "-5220 Cook county Wed. &Fri 12:00 pm – 2:00pm First Presbyterian Chu · 4-1472 Cook county Saturday 11:30 am-1:00pm St. Thomas of Canterbury"
     },
     "https://depaulchurch.org/elizabeth-ann-seton-food-pantry-and-sandwich-kitchen": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "seton"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://ststanschurch.org/providence-soup-kitchen": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "kostka"
       ],
       "error": "HTTP Error 403: Forbidden"
     },
     "https://www.saintmarys.org/parishgroups": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "mary"
       ],
       "hash": "d4cb94615569a6c7a308da9f79f022fd0cb9e23910ca5b2303fdaf32cfecb914",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "hird Saturday of the month, 11:00 a.m. to 1:00 p.m., Bishop Hayes Roo",
@@ -271,22 +271,22 @@
       ]
     },
     "https://ajustharvest.org/our-work/feeding-hungry-people/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "harvest"
       ],
       "hash": "87ee1c7f3c842c4f45efe9959ea28fab1f0041d69cf7b5870ce6b4892ae99cfa",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": []
     },
     "https://ravenswoodcommunityservices.org/food-pantry-community-kitchen/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ravens"
       ],
       "hash": "544e60c15f2e43eab8d6ebdb574aaca9eee99704ec33800fa0e16c7ad324543c",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null,
       "snippets": [
         "-Go Hot Meals, Dine-In 6 to 7PM Every Tuesday, 5:30-7:30pm All ",
@@ -300,7 +300,7 @@
       ]
     },
     "https://interfaithactionofevanston.org/what-we-do/services/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ev-mark",
         "ev-emet",
@@ -319,11 +319,11 @@
         "t United Methodist 6-7 PM  "
       ],
       "hash": "31072a7e60c36aac3419775c089b1db581203965cd2ef3a49555e4475d866647",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null
     },
     "https://www.stmarksevanston.org/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ev-mark"
       ],
@@ -339,11 +339,11 @@
         " 12 PM Sunday 8 AM - 11 AM Monday – Friday"
       ],
       "hash": "e9482470b1f29c4aeeb70cfe8a3de9cc443154b276ff6b7117b0802032ffb096",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null
     },
     "https://bethemet.org/act/soup-kitchen/": {
-      "attempt": "2026-12-20T17:32+00:00",
+      "attempt": "2026-12-21T20:44+00:00",
       "programs": [
         "ev-emet"
       ],
@@ -351,7 +351,7 @@
         "47-869-4230 Monday-Thursday 8:30 a.m.-5:00 p.m. Friday 8:30 p.m-3:00"
       ],
       "hash": "1a38f65f0665f26d9ed79a198edaf083a7312eb2d451582183e6ee0312817878",
-      "success": "2026-12-20T17:32+00:00",
+      "success": "2026-12-21T20:44+00:00",
       "error": null
     }
   },
